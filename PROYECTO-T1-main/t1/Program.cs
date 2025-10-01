@@ -17,7 +17,7 @@ namespace t1
 
             Console.WriteLine("=== SISTEMA DE FACTURACIÓN ===");
 
-            Console.Write("Ingrese nombre del producto: ");
+            Console.Write("Ingrese nombre del producto porfavor: ");
             string nomproduc = Console.ReadLine();
 
             Console.Write("Ingrese precio base del producto: S/ ");
